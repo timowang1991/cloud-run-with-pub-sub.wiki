@@ -28,7 +28,8 @@ gcloud run deploy pub-sub-run-test --image gcr.io/${PROJECT_ID}/pub-sub-run-test
 ```
 gcloud run services add-iam-policy-binding pub-sub-run-test \
    --member=serviceAccount:pub-sub-test@${PROJECT_ID}.iam.gserviceaccount.com \
-   --role=roles/run.invoker
+   --role=roles/run.invoker \
+   --region asia-east1
 ```
 
 * see logs of your cloud run after you publish a message to your topic
